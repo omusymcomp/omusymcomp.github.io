@@ -8,7 +8,7 @@
 - `theses/YYYY.yaml`: `academic_year` (整数)、`master`/`bachelor` 配列、要素は `title` と任意の `title_en`, `language` (ja/en、原題英語の場合は en) のみ。
 - `publications/{nakashima,kusunoki,manual}.yaml`: `items` 配列。必須 `id`, `title`, `authors`, `year`, `type`, `language`。任意 `venue`, `links`。`type`: journal / international-conference / domestic-conference / book / misc / presentation / other。`language`: ja / en / other。`links` は doi, pdf, arxiv, code, video, bibtex 等。IDはデータ源内で一意。参照は `source:id`。手動データを個人プロフィールに含める場合は `faculty_ids` を指定。
 - `publications/annotations.yaml`: `representative` (参照IDの配列)、`projects` (project_idから参照ID配列への辞書)。任意の追加リンクは `links` (参照IDからリンク辞書)。
-- `content/projects/`: YAML front matter: project_id, areas, status, draft, title, summary。日英で同じproject_idを用いる。
+- `content/projects/`: YAML front matter: project_id, areas, status, draft, title, summary。日英で同じproject_idを用いる。status は active（現在の研究）または completed（過去の研究）のみ。継続状況を教員が確認してから公開する。今後の研究課題・募集テーマは掲載しない。
 
 表示規則: Publicationsは代表フラグと直近5暦年の積集合。教員別の個人業績は全期間、個別研究は全期間。英語版では国内学会を非表示、英語の業績を共通表示。共著の書誌的な重複検査は行わない（ID参照の整合性検査のみ）。
 

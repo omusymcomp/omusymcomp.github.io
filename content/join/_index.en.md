@@ -3,7 +3,7 @@ title: Prospective Ph.D. Students
 ---
 
 
-Our laboratory welcomes inquiries from prospective Ph.D. students interested in neuro-symbolic AI, multi-agent and physical AI, data analytics, and mathematical optimization. Explore our [research areas](../research/) and [faculty profiles](../faculty/) before contacting a potential supervisor.
+Our laboratory welcomes inquiries from prospective Ph.D. students interested in neuro-symbolic AI, multi-agent and physical AI, data analytics, and mathematical optimization. Explore our [research areas](../research/) and [current research projects](../projects/#current-research), as well as [faculty profiles](../faculty/) before contacting a potential supervisor.
 
 ## Research environment
 

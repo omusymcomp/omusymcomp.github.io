@@ -72,7 +72,7 @@ def main():
         pid = meta["project_id"]
         check(re.fullmatch(r"[a-z0-9][a-z0-9-]*", pid), f"Invalid project ID: {p}")
         check(bool(meta["areas"]) and set(meta["areas"]) <= area_ids, f"Invalid project areas: {p}")
-        check(meta["status"] in {"active","open-topic","completed"}, f"Invalid project status: {p}")
+        check(meta["status"] in {"active","completed"}, f"Invalid project status: {p}")
         project_ids.add(pid)
     ann = load(DATA / "publications" / "annotations.yaml")
     for ref in ann["representative"]:

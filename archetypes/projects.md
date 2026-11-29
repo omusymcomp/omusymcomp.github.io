@@ -2,7 +2,7 @@
 title: "研究プロジェクト名"
 project_id: ""
 areas: []
-status: active
+status: ""
 draft: true
 summary: ""
 ---
@@ -11,10 +11,7 @@ summary: ""
 
 ## 研究背景・目的
 
-## 研究課題とアプローチ
+## 研究手法
 
 ## 研究成果
 
-## 応用可能性
-
-## 今後の研究課題

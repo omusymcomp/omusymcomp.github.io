@@ -1,2 +1,8 @@
 {{ $p := .page }}{{ $l := $p.Language.Name }}{{ $projects := where $p.Site.RegularPages "Section" "projects" }}{{ with .area }}{{ $projects = where $projects "Params.areas" "intersect" (slice .) }}{{ end }}
-{{ $labels := dict "active" (slice "現在の研究" "Current research") "open-topic" (slice "今後の研究課題" "Open research topics") "completed" (slice "過去の研究" "Completed research") }}{{ if $projects }}{{ range $status := slice "active" "open-topic" "completed" }}{{ $items := where $projects "Params.status" $status }}{{ if $items }}<h2>{{ index (index $labels $status) (cond (eq $l "ja") 0 1) }}</h2><div class="project-grid">{{ range sort $items "Title" }}<article class="project-card"><h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>{{ if .Params.translation_fallback }}<span class="tag">Japanese only</span>{{ else }}{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}{{ end }}</article>{{ end }}</div>{{ end }}{{ end }}{{ else }}<p class="muted">{{ i18n "noData" }}</p>{{ end }}
+{{ $labels := dict "active" (slice "現在の研究" "Current research") "completed" (slice "過去の研究" "Past research") }}
+{{ range $status := slice "active" "completed" }}
+{{ $items := where $projects "Params.status" $status }}
+{{ if or $items (eq $status "active") }}
+<h2 id="{{ if eq $status "active" }}current-research{{ else }}past-research{{ end }}">{{ index (index $labels $status) (cond (eq $l "ja") 0 1) }}</h2>
+{{ if $items }}<div class="project-grid">{{ range sort $items "Title" }}<article class="project-card"><h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>{{ if .Params.translation_fallback }}<span class="tag">Japanese only</span>{{ else }}{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}{{ end }}</article>{{ end }}</div>{{ else }}<p class="muted">{{ i18n "noData" }}</p>{{ end }}
+{{ end }}{{ end }}

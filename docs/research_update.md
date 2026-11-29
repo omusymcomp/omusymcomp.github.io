@@ -1,8 +1,8 @@
 # 研究紹介・研究業績
 
-研究プロジェクトは数年継続する研究課題を単位に、`hugo new projects/my-project.ja.md` で作成。英語は同じbasenameの `.en.md`。`project_id` は公開後固定し、日英で同じ値にする。`areas` は `research_areas.yaml` のIDを複数指定可能。status は active / open-topic / completed。draft は公開準備状態であり秘密保護ではない。
+研究プロジェクトは数年継続する研究課題を単位に、`hugo new projects/my-project.ja.md` で作成。英語は同じbasenameの `.en.md`。`project_id` は公開後固定し、日英で同じ値にする。`areas` は `research_areas.yaml` のIDを複数指定可能。status は active（現在の研究）/ completed（過去の研究）の2種類。継続状況は教員が確認する。draft は公開準備状態であり秘密保護ではない。
 
-公開可能な概要・背景・課題・アプローチ・成果・応用・今後の研究課題・画像等を記載する。第2弾でYouTube・GIF・MP4用shortcodeを用意する。未発表の機密情報は登録しない。
+公開可能な研究概要・研究背景と目的・研究手法・研究成果・図や動画を記載する。関連業績は annotations.yaml から自動表示する。応用可能性は必要に応じて背景または成果に含める。今後の研究課題や配属後の募集テーマは明示しない。配属・進学希望者には現在の研究内容と成果を参考にしてもらう。未発表の機密情報は登録しない。
 
 業績の正本はresearchmap。教員別の公開書誌情報を `data/publications/nakashima.yaml`, `kusunoki.yaml` に格納する。手動補足は `manual.yaml`。同じ共著論文が両教員に含まれても重複除去しない。安定したIDを使用し再取得時にも維持する。生JSON/CSVは公開リポジトリ外へ保存。取得・変換の実装は実データの項目と公開範囲を確認してから行う。
 
