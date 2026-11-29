@@ -61,6 +61,9 @@ jobs:
           for f in index.html en/index.html research/index.html en/research/index.html publications/index.html en/publications/index.html members/index.html en/members/index.html news/index.html en/news/index.html collaboration/index.html join/index.html en/join/index.html access/index.html en/access/index.html; do
             test -s "public/$f" || { echo "Missing: $f"; exit 1; }
           done
+      - name: Validate generated links and assets
+        if: steps.phase.outputs.ready == 'true'
+        run: python scripts/validate_site.py
       - name: Upload Pages artifact
         if: steps.phase.outputs.ready == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PAGES_ENABLED == 'true'
         uses: actions/upload-pages-artifact@v5
