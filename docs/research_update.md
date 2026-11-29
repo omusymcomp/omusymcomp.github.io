@@ -20,7 +20,16 @@ API利用にはJSTへの申請・承認が必要なため、当面は研究者�
 公式マニュアル: https://guide.researchmap.jp/index.php?title=Researchmap利用者マニュアル/研究者用/登録、更新/研究者・業績エクスポート
 API申請案内: https://researchmap.jp/public/other-document/application
 
-実データの形式・公開フラグの確認後に変換スクリプトを実装する。現状の公開プロフィールURLへの直接アクセスは403で確認できていない。
+実データでJSONL形式（各行に insert と merge）を確認し、`scripts/import_researchmap.py` を実装した。全業績を含む一つのJSONLでも処理できる。公開プロフィールURLへの直接アクセスは未確認。
+
+```bash
+python scripts/import_researchmap.py private-import/rm_achievements.jsonl data/publications/nakashima.yaml
+python scripts/validate_data.py
+```
+
+楠木先生の場合は出力先を `data/publications/kusunoki.yaml` に変更する。公開データ（display=disclosed）の論文・MISC・書籍・講演のみを抽出する。元の業績種別と業績IDから安定ID（rm-種別-ID）を生成し、ユーザーIDは出力しない。出力はJSON記法のYAMLである。論文の種別が未設定ならその他、MISC・講演は会議名の語句で暫定分類する。言語情報がなければタイトルから暫定判定する。公開前に分類や言語を確認する。出版年やタイトルが未入力の場合は警告し、通常は出力を停止する。除外を確認してから --allow-incomplete を指定できる。
+
+2026-11-30の初回取込: 中島先生の621レコードから513業績。対象外107件、出版年未入力1件（published_papers:23869071）を除外。既存のannotations.yamlは変更しない。代表業績は別途選定する。
 
 `annotations.yaml` の `representative` に `nakashima:record-id` 等の参照を並べ、`projects` にプロジェクトIDごとの関連業績参照を並べる。これにより業績本文を複製しない。必要に応じて手動補足のリンクを別途管理する（第2弾で表示）。
 

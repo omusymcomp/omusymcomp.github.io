@@ -13,3 +13,5 @@
 表示規則: Publicationsは代表フラグと直近5暦年の積集合。教員別の個人業績は全期間、個別研究は全期間。英語版では国内学会を非表示、英語の業績を共通表示。共著の書誌的な重複検査は行わない（ID参照の整合性検査のみ）。
 
 未確認の値は空またはnull。記入例は `examples/` に置き公開しない。
+
+researchmap取込由来の任意項目: `source_type`, `source_subtype`, `volume`, `number`, `starting_page`, `ending_page`。`source_type` と業績IDを用いた安定IDを維持する。未登録著者は空配列、未登録の出版年は要確認として取込から除外する。
