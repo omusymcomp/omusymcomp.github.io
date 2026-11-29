@@ -1,0 +1,86 @@
+name: Validate, build and deploy Hugo
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 1 1 *'
+
+permissions:
+  contents: read
+
+env:
+  HUGO_VERSION: '0.170.1'
+  TZ: Asia/Tokyo
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.phase.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Validate data
+        run: |
+          python -m pip install -r scripts/requirements.txt
+          python scripts/validate_data.py
+      - name: Install Hugo
+        shell: bash
+        run: |
+          set -euo pipefail
+          file="hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
+          curl --fail --silent --show-error --location --retry 3             "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/${file}"             -o "$RUNNER_TEMP/$file"
+          echo "841a5462853aefc9942e4de1e8a5d75584b6a5181941e6ad3f1d745190e03cd8  $RUNNER_TEMP/$file" | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/hugo-bin"
+          tar -xzf "$RUNNER_TEMP/$file" -C "$RUNNER_TEMP/hugo-bin" hugo
+          echo "$RUNNER_TEMP/hugo-bin" >> "$GITHUB_PATH"
+      - name: Validate Hugo configuration
+        run: |
+          hugo version
+          hugo config > /dev/null
+      - name: Detect phase 2 templates
+        id: phase
+        run: |
+          if test -f layouts/home.html && test -f layouts/baseof.html; then
+            echo 'ready=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'ready=false' >> "$GITHUB_OUTPUT"
+            echo 'Phase 1: no HTML templates; deployment intentionally skipped.'
+          fi
+      - name: Build site
+        if: steps.phase.outputs.ready == 'true'
+        run: |
+          python scripts/build_site.py
+          for f in index.html en/index.html research/index.html en/research/index.html publications/index.html en/publications/index.html members/index.html en/members/index.html news/index.html en/news/index.html collaboration/index.html join/index.html en/join/index.html access/index.html en/access/index.html; do
+            test -s "public/$f" || { echo "Missing: $f"; exit 1; }
+          done
+      - name: Upload Pages artifact
+        if: steps.phase.outputs.ready == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PAGES_ENABLED == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    if: needs.build.outputs.ready == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.PAGES_ENABLED == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

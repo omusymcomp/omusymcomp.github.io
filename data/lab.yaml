@@ -1,0 +1,37 @@
+name:
+  ja: 共生コンピューティング研究室
+  en: Laboratory of Symbiotic Computing
+university:
+  ja: 大阪公立大学
+  en: Osaka Metropolitan University
+affiliation:
+  ja:
+  - 大学院情報学研究科 学際情報学専攻
+  - 現代システム科学域 知識情報システム学類
+  en: []
+campus:
+  ja: 中百舌鳥キャンパス
+  en: Nakamozu Campus
+address:
+  ja: 〒599-8531 大阪府堺市中区学園町1-1 B4棟
+  en: B4 Building, 1-1 Gakuen-cho, Naka-ku, Sakai, Osaka 599-8531, Japan
+rooms:
+  student: B4-W406
+  computing: B1-220
+github: https://github.com/omusymcomp
+mission:
+  ja: 異なる知能をつなぐAI
+  en: AI for Connecting Diverse Forms of Intelligence
+vision:
+  ja: 人・AI・ロボットが共生する社会の実現
+  en: A society in which humans, AI systems, and robots coexist and work together
+research_policy:
+  ja: AI for AI：AIを活用してAI自身の研究開発を加速する
+  en: 'AI for AI: using AI to accelerate research and development in AI.'
+roles:
+- ja: 理論をつくる
+  en: Develop theories
+- ja: 基盤を作る
+  en: Build foundations
+- ja: 知能をつなぐ
+  en: Connect forms of intelligence

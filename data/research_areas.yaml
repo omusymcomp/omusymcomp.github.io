@@ -1,0 +1,33 @@
+areas:
+- id: neuro-symbolic
+  title:
+    ja: ニューロシンボリックAI
+    en: Neuro-Symbolic AI
+  summary:
+    ja: 学習・知識表現・推論・説明可能AI
+    en: Learning, knowledge representation, reasoning, and explainable AI
+  image: images/research/fuzzy-rules.webp
+- id: multi-agent
+  title:
+    ja: マルチエージェントAI・フィジカルAI
+    en: Multi-Agent AI and Physical AI
+  summary:
+    ja: 自律エージェント・協調・競合・ロボット
+    en: Autonomous agents, cooperation, competition, and robotics
+  image: images/research/robocup-simulation.webp
+- id: data-analytics
+  title:
+    ja: データ分析・スポーツ情報
+    en: Data Analytics and Sports Informatics
+  summary:
+    ja: データからの理解・予測・評価
+    en: Understanding, prediction, and evaluation through data
+  image: images/research/traffic-card.webp
+- id: optimization
+  title:
+    ja: 数理最適化・数値計算
+    en: Mathematical Optimization and Numerical Computing
+  summary:
+    ja: 最適化アルゴリズム・数値解析・計算基盤
+    en: Optimization algorithms, numerical analysis, and computational foundations
+  image: images/research/optimization-surface.webp

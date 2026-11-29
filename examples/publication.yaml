@@ -1,0 +1,16 @@
+items:
+- id: example-001
+  title: SAMPLE — not a real publication
+  authors:
+  - Example Author
+  year: 2026
+  type: international-conference
+  language: en
+  venue: Example Conference
+  links:
+    doi: ''
+    pdf: ''
+    arxiv: ''
+    code: ''
+    video: ''
+    bibtex: ''

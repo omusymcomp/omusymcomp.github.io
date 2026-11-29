@@ -1,0 +1,107 @@
+baseURL = 'https://omusymcomp.github.io/'
+defaultContentLanguage = 'ja'
+defaultContentLanguageInSubdir = false
+timeZone = 'Asia/Tokyo'
+enableRobotsTXT = true
+
+[params]
+  newsLimit = 5
+  representativeYears = 5
+  schemaVersion = 1
+
+[languages.ja]
+  label = '日本語'
+  locale = 'ja-JP'
+  title = '共生コンピューティング研究室'
+  weight = 1
+
+[languages.en]
+  label = 'English'
+  locale = 'en'
+  title = 'Laboratory of Symbiotic Computing'
+  weight = 2
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+[markup.goldmark.renderer]
+  unsafe = false
+
+[caches.images]
+  dir = ':cacheDir/images'
+
+[[languages.ja.menus.main]]
+  name = "ホーム"
+  pageRef = "/"
+  weight = 10
+
+[[languages.ja.menus.main]]
+  name = "研究内容"
+  pageRef = "/research"
+  weight = 20
+
+[[languages.ja.menus.main]]
+  name = "研究業績"
+  pageRef = "/publications"
+  weight = 30
+
+[[languages.ja.menus.main]]
+  name = "メンバー"
+  pageRef = "/members"
+  weight = 40
+
+[[languages.ja.menus.main]]
+  name = "ニュース"
+  pageRef = "/news"
+  weight = 50
+
+[[languages.ja.menus.main]]
+  name = "企業の方へ"
+  pageRef = "/collaboration"
+  weight = 60
+
+[[languages.ja.menus.main]]
+  name = "配属・進学希望者へ"
+  pageRef = "/join"
+  weight = 70
+
+[[languages.ja.menus.main]]
+  name = "アクセス・連絡先"
+  pageRef = "/access"
+  weight = 80
+
+[[languages.en.menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 10
+
+[[languages.en.menus.main]]
+  name = "Research"
+  pageRef = "/research"
+  weight = 20
+
+[[languages.en.menus.main]]
+  name = "Publications"
+  pageRef = "/publications"
+  weight = 30
+
+[[languages.en.menus.main]]
+  name = "Members"
+  pageRef = "/members"
+  weight = 40
+
+[[languages.en.menus.main]]
+  name = "News"
+  pageRef = "/news"
+  weight = 50
+
+[[languages.en.menus.main]]
+  name = "Prospective Ph.D. Students"
+  pageRef = "/join"
+  weight = 60
+
+[[languages.en.menus.main]]
+  name = "Contact"
+  pageRef = "/access"
+  weight = 70

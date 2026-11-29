@@ -1,0 +1,1 @@
+{{ $src := .Get "src" }}{{ $alt := .Get "alt" }}{{ if not (and $src $alt) }}{{ errorf "figure requires src and alt: %s" .Position }}{{ end }}<figure class="media-figure"><img src="{{ $src | relURL }}" alt="{{ $alt }}" loading="lazy">{{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>

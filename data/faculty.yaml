@@ -1,0 +1,29 @@
+faculty:
+- id: nakashima
+  name:
+    ja: 中島 智晴
+    en: Tomoharu Nakashima
+  position:
+    ja: 教授
+    en: Professor
+  email: tomoharu.nakashima@omu.ac.jp
+  room: B4-W403
+  researchmap: https://researchmap.jp/read0055756
+  photo: ''
+  profile:
+    ja: ''
+    en: ''
+- id: kusunoki
+  name:
+    ja: 楠木 祥文
+    en: Yoshifumi Kusunoki
+  position:
+    ja: 講師
+    en: Lecturer
+  email: yoshifumi.kusunoki@omu.ac.jp
+  room: B4-W404
+  researchmap: https://researchmap.jp/yoshifumikusunoki
+  photo: ''
+  profile:
+    ja: ''
+    en: ''

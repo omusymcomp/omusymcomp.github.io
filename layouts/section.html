@@ -1,0 +1,10 @@
+{{ define "main" }}{{ $l := .Language.Name }}<section class="wrap inner">{{ partial "page-head.html" . }}<div class="prose">{{ .Content }}</div>
+{{ if eq .Section "research" }}{{ partial "areas.html" . }}<section class="subsection"><h2>{{ if eq $l "ja" }}研究プロジェクト{{ else }}Research projects{{ end }}</h2><p><a href="{{ "projects/" | relLangURL }}">{{ if eq $l "ja" }}すべての研究プロジェクト{{ else }}All research projects{{ end }} →</a></p>{{ partial "projects.html" (dict "page" .) }}</section>
+{{ else if eq .Section "projects" }}{{ partial "projects.html" (dict "page" .) }}
+{{ else if eq .Section "publications" }}{{ $records := partial "publication-records.html" . }}{{ $refs := hugo.Data.publications.annotations.representative }}{{ $year := int (now.Format "2006") }}{{ $records = where (where (where $records "ref" "in" $refs) "year" "ge" (sub $year (sub .Site.Params.representativeYears 1))) "year" "le" $year }}<p class="muted">{{ if eq $l "ja" }}代表的な研究業績（直近5暦年）{{ else }}Selected publications (last five calendar years){{ end }}</p>{{ partial "publications.html" (dict "page" . "records" $records) }}
+{{ else if eq .Section "members" }}{{ partial "members.html" . }}
+{{ else if eq .Section "faculty" }}{{ partial "faculty-list.html" . }}
+{{ else if eq .Section "theses" }}{{ partial "theses.html" . }}
+{{ else if eq .Section "news" }}{{ partial "news-list.html" (dict "page" .) }}<p><a href="{{ "categories/" | relLangURL }}">{{ if eq $l "ja" }}カテゴリ別{{ else }}By category{{ end }} →</a></p>
+{{ else if eq .Section "access" }}{{ partial "access.html" . }}
+{{ else }}<ul class="link-list">{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }} <span>→</span></a></li>{{ end }}</ul>{{ if or (eq .Section "join") (eq .Section "collaboration") }}<p><a class="action" href="{{ "access/" | relLangURL }}">{{ if eq $l "ja" }}お問い合わせ{{ else }}Contact us{{ end }} →</a></p>{{ end }}{{ end }}</section>{{ end }}

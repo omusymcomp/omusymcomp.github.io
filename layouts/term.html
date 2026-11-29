@@ -1,0 +1,1 @@
+{{ define "main" }}<section class="wrap inner">{{ partial "page-head.html" . }}<ul class="link-list">{{ range .Pages.ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }} <span>→</span></a></li>{{ end }}</ul></section>{{ end }}
