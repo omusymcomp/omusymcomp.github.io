@@ -9,6 +9,10 @@ faculty:
   email: tomoharu.nakashima@omu.ac.jp
   room: B4-W403
   researchmap: https://researchmap.jp/read0055756
+  google_scholar: ''
+  scopus: ''
+  google_scholar_search: 'https://scholar.google.com/scholar?q=%22Tomoharu%20Nakashima%22'
+  scopus_search: 'https://www.scopus.com/freelookup/form/author.uri'
   photo: ''
   profile:
     ja: ''
@@ -23,6 +27,10 @@ faculty:
   email: yoshifumi.kusunoki@omu.ac.jp
   room: B4-W404
   researchmap: https://researchmap.jp/yoshifumikusunoki
+  google_scholar: ''
+  scopus: ''
+  google_scholar_search: 'https://scholar.google.com/scholar?q=%22Yoshifumi%20Kusunoki%22'
+  scopus_search: 'https://www.scopus.com/freelookup/form/author.uri'
   photo: ''
   profile:
     ja: ''
