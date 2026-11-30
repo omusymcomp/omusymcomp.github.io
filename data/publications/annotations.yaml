@@ -17,4 +17,37 @@ representative:
   - nakashima:rm-published_papers-46202954
   - nakashima:rm-published_papers-46203525
   - nakashima:rm-published_papers-43809039
-projects: {}
+projects:
+  fuzzy-xai:
+    - nakashima:rm-published_papers-49731008
+    - nakashima:rm-published_papers-42067458
+    - nakashima:rm-published_papers-46203525
+    - nakashima:rm-presentations-43820497
+    - nakashima:rm-misc-14611885
+  robocup-multi-agent:
+    - nakashima:rm-published_papers-46202954
+    - nakashima:rm-published_papers-43809039
+    - nakashima:rm-presentations-43817300
+    - nakashima:rm-published_papers-29334728
+    - nakashima:rm-misc-34293097
+  sports-analytics:
+    - nakashima:rm-presentations-46202205
+    - nakashima:rm-presentations-46202455
+    - nakashima:rm-presentations-43817292
+  industrial-quality:
+    - nakashima:rm-published_papers-54033348
+    - nakashima:rm-published_papers-45785850
+    - nakashima:rm-presentations-43820537
+  spectroscopic-analysis:
+    - nakashima:rm-published_papers-48484601
+    - nakashima:rm-published_papers-46202936
+  optimization-ml:
+    - nakashima:rm-published_papers-52726475
+    - nakashima:rm-published_papers-48604148
+    - nakashima:rm-published_papers-43820637
+    - nakashima:rm-misc-43809250
+  construction-estimation:
+    - nakashima:rm-misc-43811916
+    - nakashima:rm-published_papers-43817161
+    - nakashima:rm-presentations-43820552
+    - nakashima:rm-misc-43809252

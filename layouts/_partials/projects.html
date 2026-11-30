@@ -4,5 +4,5 @@
 {{ $items := where $projects "Params.status" $status }}
 {{ if or $items (eq $status "active") }}
 <h2 id="{{ if eq $status "active" }}current-research{{ else }}past-research{{ end }}">{{ index (index $labels $status) (cond (eq $l "ja") 0 1) }}</h2>
-{{ if $items }}<div class="project-grid">{{ range sort $items "Title" }}<article class="project-card"><h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>{{ if .Params.translation_fallback }}<span class="tag">Japanese only</span>{{ else }}{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}{{ end }}</article>{{ end }}</div>{{ else }}<p class="muted">{{ i18n "noData" }}</p>{{ end }}
+{{ if $items }}<div class="project-grid">{{ range $items.ByWeight }}<article class="project-card"><h3><a href="{{ .RelPermalink }}">{{ .Title }} →</a></h3>{{ if .Params.translation_fallback }}<span class="tag">Japanese only</span>{{ else }}{{ with .Params.summary }}<p>{{ . }}</p>{{ end }}{{ end }}</article>{{ end }}</div>{{ else }}<p class="muted">{{ i18n "noData" }}</p>{{ end }}
 {{ end }}{{ end }}
