@@ -17,3 +17,5 @@
 researchmap取込由来の任意項目: `source_type`, `source_subtype`, `volume`, `number`, `starting_page`, `ending_page`。`source_type` と業績IDを用いた安定IDを維持する。未登録著者は空配列、未登録の出版年は要確認として取込から除外する。
 
 教員の外部業績リンク: `google_scholar` と `scopus` は本人確認済みのプロフィールURL。未確認時は空文字とし、`google_scholar_search`（氏名検索）・`scopus_search`（著者検索）を明示的な検索リンクとして表示する。個別URL確認後は検索リンクより優先する。教員一覧と個別紹介で同一のpartialを利用する。
+
+教員プロフィールの追加項目: `degree` は日英の学位、`profile` は日英の専門分野概要、`kaken`、`linkedin`、`university_profile` は外部プロフィールURL。詳細経歴は `content/faculty/{id}.{ja,en}.md` に記述する。写真は教員提供の大学公式写真を WebP にして `static/images/faculty/` に保存。海外研究歴は兼任による重複期間をそのまま掲載する。

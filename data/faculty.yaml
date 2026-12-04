@@ -13,10 +13,16 @@ faculty:
   scopus: ''
   google_scholar_search: 'https://scholar.google.com/scholar?q=%22Tomoharu%20Nakashima%22'
   scopus_search: 'https://www.scopus.com/freelookup/form/author.uri'
-  photo: ''
+  photo: images/faculty/nakashima.webp
+  kaken: https://nrid.nii.ac.jp/ja/nrid/1000020326276/
+  linkedin: https://jp.linkedin.com/in/tomoharu-nakashima-51263519
+  university_profile: https://kyoiku-kenkyudb.omu.ac.jp/html/100001602_ja.html
+  degree:
+    ja: 博士（工学），大阪府立大学
+    en: Ph.D. in Engineering, Osaka Prefecture University
   profile:
-    ja: ''
-    en: ''
+    ja: 人工知能，計算知能，ファジィシステム，説明可能AI，機械学習，マルチエージェントシステム
+    en: Artificial intelligence, computational intelligence, fuzzy systems, explainable AI, machine learning, and multi-agent systems
 - id: kusunoki
   name:
     ja: 楠木 祥文
@@ -31,7 +37,12 @@ faculty:
   scopus: ''
   google_scholar_search: 'https://scholar.google.com/scholar?q=%22Yoshifumi%20Kusunoki%22'
   scopus_search: 'https://www.scopus.com/freelookup/form/author.uri'
-  photo: ''
+  photo: images/faculty/kusunoki.webp
+  kaken: https://nrid.nii.ac.jp/ja/nrid/1000030588322/
+  university_profile: https://kyoiku-kenkyudb.omu.ac.jp/html/100002474_ja.html
+  degree:
+    ja: 博士（工学），大阪大学
+    en: Ph.D. in Engineering, Osaka University
   profile:
-    ja: ''
-    en: ''
+    ja: 数理最適化，機械学習，パターン識別，クラスタリング，ラフ集合理論，データマイニング
+    en: Mathematical optimization, machine learning, pattern classification, clustering, rough set theory, and data mining
