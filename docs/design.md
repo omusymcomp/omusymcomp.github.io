@@ -21,3 +21,5 @@ Hugoのファイル名ベースの翻訳を利用する。英訳なしのニュ�
 第2弾のテンプレートは現行Hugoの `layouts/baseof.html`, `home.html`, `page.html`, `section.html`, `taxonomy.html`, `term.html`, `layouts/_partials`, `layouts/_shortcodes` を基本とする。情報が空の場合は掲載準備中とし架空データを掲載しない。
 
 出典・確認事項: 2026年8月3日研究室紹介資料（スライド1–9）、大学の旧研究室ページ https://www.omu.ac.jp/i/scom/contact/ および https://www.omu.ac.jp/i/scom/members/ 。英語研究室名は壁打ち採用案、英語所属正式表記は未確認。最新学生数、就職先、学位論文、researchmap実データ、研究画像の公開許諾は未確認。
+
+卒業生の就職先一覧はメンバーから配属・進学希望者向けページ（日本語・英語の join セクション）へ移動する。組織名のみを掲載し、年度・人数・氏名は掲載しない。卒業論文・修士論文のリンクは従来のメンバーページに残す。

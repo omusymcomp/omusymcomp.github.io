@@ -1,0 +1,1 @@
+{{ $l := .Language.Name }}<h2>{{ if eq $l "ja" }}卒業生の就職先{{ else }}Alumni employers{{ end }}</h2>{{ with hugo.Data.careers.organizations }}<ul class="careers">{{ range . }}<li>{{ if eq $l "en" }}{{ .name_en | default .name }}{{ else }}{{ .name }}{{ end }}</li>{{ end }}</ul>{{ else }}<p class="muted">{{ i18n "noData" }}</p>{{ end }}
