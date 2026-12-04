@@ -1,14 +1,14 @@
-# Source: https://www.omu.ac.jp/i/scom/theses/
-# March graduation belongs to the preceding academic year; September belongs to the same year.
+# Source: laboratory alumni records (internal); title-only public extract.
+# March graduation belongs to the preceding academic year.
 {
   "academic_year": 2020,
   "master": [
     {
-      "title": "RoboCup サッカーシミュレーション2D におけるオンライン競技システムの開発",
+      "title": "RoboCupサッカーシミュレーシヨン2Dにおけるオンライン競技システムの開 発",
       "language": "ja"
     },
     {
-      "title": "認知症ケア教育を題材としたロールプレイングにおけるCGキャラクター利用の効果",
+      "title": "認知症ケア教育を題材としたロールプレイングにおけるCGキャラクター利用の効 果",
       "language": "ja"
     },
     {
@@ -18,7 +18,7 @@
   ],
   "bachelor": [
     {
-      "title": "エリア監視問題における自律ロボットの視野導入と巡回地点の位置最適化",
+      "title": "エリア監視問題における自立ロボットの視野導入と巡回地点の位置最適化",
       "language": "ja"
     },
     {

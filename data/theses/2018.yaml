@@ -1,19 +1,19 @@
-# Source: https://www.omu.ac.jp/i/scom/theses/
-# March graduation belongs to the preceding academic year; September belongs to the same year.
+# Source: laboratory alumni records (internal); title-only public extract.
+# March graduation belongs to the preceding academic year.
 {
   "academic_year": 2018,
   "master": [
     {
-      "title": "Strategy Analysis of RoboCup Soccer based on Action Co-Occurrences",
-      "language": "en"
+      "title": "移動軌跡中の滞在開始時刻と滞在時間に着目した異常検知手法",
+      "language": "ja"
     },
     {
       "title": "RoboCupサッカーにおける行動列からの評価関数モデリング",
       "language": "ja"
     },
     {
-      "title": "移動軌跡中の滞在開始時刻と滞在時間に着目した異常検知手法",
-      "language": "ja"
+      "title": "Strategy Analysis of RoboCup Soccer based on Action Co-Occurrences",
+      "language": "en"
     }
   ],
   "bachelor": [

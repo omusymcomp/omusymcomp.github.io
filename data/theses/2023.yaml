@@ -1,60 +1,40 @@
-# Source: https://www.omu.ac.jp/i/scom/theses/
-# March graduation belongs to the preceding academic year; September belongs to the same year.
+# Source: laboratory alumni records (internal); title-only public extract.
+# March graduation belongs to the preceding academic year.
 {
   "academic_year": 2023,
   "master": [
     {
-      "title": "ミニ四駆AI のためのシミュレータ環境開発",
+      "title": "RoboCupにおけるDTWを用いた戦術分析",
       "language": "ja"
     },
     {
-      "title": "動的環境における多クラスオンライン学習ファジィ識別器",
-      "language": "ja"
-    },
-    {
-      "title": "ミニ四駆 AI における地磁気センサを使用した位置推定",
-      "language": "ja"
-    },
-    {
-      "title": "RoboCup フォーメーション分析におけるタイルコーディングの使用",
-      "language": "ja"
-    },
-    {
-      "title": "進化計算を用いた RoboCup サッカーチームのパラメータチューニング",
-      "language": "ja"
-    },
-    {
-      "title": "セルフロックナット締め付けにおける進化計算を用いた着座検知指標の生成",
+      "title": "複数回訪問を考慮した監視経路最適化法の提案",
       "language": "ja"
     }
   ],
   "bachelor": [
     {
-      "title": "自動微分ライブラリに対するテスト手法の提案",
+      "title": "サポートベクトルマシンに対する座標降下法の性能調査",
       "language": "ja"
     },
     {
-      "title": "ミニ四駆 AI における地磁気データを利用した位置推定手法",
+      "title": "RoboCupサッカーにおけるLightGBMを用いたシュート予測モデルの検討",
       "language": "ja"
     },
     {
-      "title": "RoboCup における LSTM を用いたボール及び選手の軌道予測",
+      "title": "目的関数の逐次線形化に基づくロバストk-meansアルゴリズム",
       "language": "ja"
     },
     {
-      "title": "Attention 機構を用いたファジィ識別器の説明可能性に対する一考察",
+      "title": "ルール削除機能を搭載したSIRMs ファジィシステムの一考察",
       "language": "ja"
     },
     {
-      "title": "RoboCup サッカーシミュレーション 2D リーグにおける環境構築ツールの開発",
+      "title": "自動微分における計算グラフ連結の実装",
       "language": "ja"
     },
     {
-      "title": "建築工事設計図書における建具符号検出システムの開発",
-      "language": "ja"
-    },
-    {
-      "title": "幾何マージンを最大化する多クラスサポートベクトルマシンに対する Truncated Newton 法",
+      "title": "ラベルノイズのある動的環境におけるPassive-Aggressive学習ファジィ識別器の性能調査",
       "language": "ja"
     }
   ]

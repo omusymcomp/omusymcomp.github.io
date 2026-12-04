@@ -1,3 +1,49 @@
-academic_year: 2025
-master: []
-bachelor: []
+# Source: laboratory alumni records (internal); title-only public extract.
+# March graduation belongs to the preceding academic year.
+{
+  "academic_year": 2025,
+  "master": [
+    {
+      "title": "高性能な自動微分ライブラリの実装に関する一提案",
+      "language": "ja"
+    },
+    {
+      "title": "幾何マージン最大化多クラスSVM に対するBregman 距離を用いた近接点アルゴリズム",
+      "language": "ja"
+    },
+    {
+      "title": "ドリフト検知と粒子フィルタを統合したオンライン学習ファジィ識別器",
+      "language": "ja"
+    },
+    {
+      "title": "多クラス分類SIRMs ファジィシステムの構成とルール削除機構",
+      "language": "ja"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "現実サッカーにおけるSituation Score によるサッカー局面の定量的な評価モデル構築の検討",
+      "language": "ja"
+    },
+    {
+      "title": "導関数最小化に基づく加法スプライン識別",
+      "language": "ja"
+    },
+    {
+      "title": "実車の速度計測に基づくミニ四駆シミュレータにおけるトルク特性の同定",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup サッカーにおける新規参入者のためのRAGを用いたコード理解支援",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup における失点場面の分析",
+      "language": "ja"
+    },
+    {
+      "title": "データ駆動型モジュール構造を導入したSIRMsファジィ分類器の説明可能性に関する一考察",
+      "language": "ja"
+    }
+  ]
+}
