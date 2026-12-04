@@ -1,0 +1,33 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2018,
+  "master": [
+    {
+      "title": "Strategy Analysis of RoboCup Soccer based on Action Co-Occurrences",
+      "language": "en"
+    },
+    {
+      "title": "RoboCupサッカーにおける行動列からの評価関数モデリング",
+      "language": "ja"
+    },
+    {
+      "title": "移動軌跡中の滞在開始時刻と滞在時間に着目した異常検知手法",
+      "language": "ja"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "学習者の理解度を反映した問題評価方法の検討",
+      "language": "ja"
+    },
+    {
+      "title": "VRAE による移動軌跡の異常検知における変分下限の利用",
+      "language": "ja"
+    },
+    {
+      "title": "離散蛍アルゴリズムへのセグメントの導入",
+      "language": "ja"
+    }
+  ]
+}

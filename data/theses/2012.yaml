@@ -1,0 +1,16 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2012,
+  "master": [],
+  "bachelor": [
+    {
+      "title": "高齢者見守り環境における居住者シミュレーション",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCupサッカーシミュレーションにおける敵フォーメーションのモデル化",
+      "language": "ja"
+    }
+  ]
+}

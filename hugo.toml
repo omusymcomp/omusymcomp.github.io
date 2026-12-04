@@ -5,7 +5,7 @@ timeZone = 'Asia/Tokyo'
 enableRobotsTXT = true
 
 [params]
-  newsLimit = 5
+  newsLimit = 3
   representativeYears = 5
   schemaVersion = 1
 

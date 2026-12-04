@@ -1,0 +1,29 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2014,
+  "master": [
+    {
+      "title": "Improving particle swarm optimization algorithm and its application to physical traveling salesman problems with a dynamic search space,”",
+      "language": "en"
+    },
+    {
+      "title": "Bag of Words を用いた時系列データクラスタリング手法の提案",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCupに対するSIRMsを用いた位置予測モデル",
+      "language": "ja"
+    },
+    {
+      "title": "A study on Macrophages Movement using 3D Video Images Analysis",
+      "language": "en"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "RoboCup サッカーにおけるセットプレイのマーク割り当て手法に関する検討",
+      "language": "ja"
+    }
+  ]
+}

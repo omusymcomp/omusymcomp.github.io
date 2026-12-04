@@ -1,0 +1,61 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2023,
+  "master": [
+    {
+      "title": "ミニ四駆AI のためのシミュレータ環境開発",
+      "language": "ja"
+    },
+    {
+      "title": "動的環境における多クラスオンライン学習ファジィ識別器",
+      "language": "ja"
+    },
+    {
+      "title": "ミニ四駆 AI における地磁気センサを使用した位置推定",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup フォーメーション分析におけるタイルコーディングの使用",
+      "language": "ja"
+    },
+    {
+      "title": "進化計算を用いた RoboCup サッカーチームのパラメータチューニング",
+      "language": "ja"
+    },
+    {
+      "title": "セルフロックナット締め付けにおける進化計算を用いた着座検知指標の生成",
+      "language": "ja"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "自動微分ライブラリに対するテスト手法の提案",
+      "language": "ja"
+    },
+    {
+      "title": "ミニ四駆 AI における地磁気データを利用した位置推定手法",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup における LSTM を用いたボール及び選手の軌道予測",
+      "language": "ja"
+    },
+    {
+      "title": "Attention 機構を用いたファジィ識別器の説明可能性に対する一考察",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup サッカーシミュレーション 2D リーグにおける環境構築ツールの開発",
+      "language": "ja"
+    },
+    {
+      "title": "建築工事設計図書における建具符号検出システムの開発",
+      "language": "ja"
+    },
+    {
+      "title": "幾何マージンを最大化する多クラスサポートベクトルマシンに対する Truncated Newton 法",
+      "language": "ja"
+    }
+  ]
+}

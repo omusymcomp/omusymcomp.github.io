@@ -1,0 +1,29 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2019,
+  "master": [
+    {
+      "title": "RoboCupサッカーの試合データを⽤いた重要な特徴量の分析",
+      "language": "ja"
+    },
+    {
+      "title": "順シミュレーションにより⽣成された予測局⾯を⽤いたサッカーの試合状況評価",
+      "language": "ja"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "Word2Vec を⽤いたRoboCup Soccer のチーム分析",
+      "language": "ja"
+    },
+    {
+      "title": "ドローン警備の経路最適化における離散蛍アルゴリズムの初期解⽣成⽅法",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup サッカーにおける個体間の相性に注⽬した動的なポジション変更",
+      "language": "ja"
+    }
+  ]
+}

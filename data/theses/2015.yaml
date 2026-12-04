@@ -1,0 +1,41 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2015,
+  "master": [
+    {
+      "title": "A Study on General Video Game Playing Artificial Intelligence",
+      "language": "en"
+    },
+    {
+      "title": "隠れマルコフモデルと混合正規分布を用いた異常検知システムの開発",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup サッカーにおけるキック分布を用いたゲーム戦術の切り替え",
+      "language": "ja"
+    },
+    {
+      "title": "Selecting the Best Player Distribution Based on Bayes' Estimation in RoboCup Soccer 2D Simulation",
+      "language": "en"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "RoboCup サッカーにおける SIRMs を用いた敵位置予測と１対１の守備への応用",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup Soccer Simulation 2D リーグのチームデータ集計とその解析",
+      "language": "ja"
+    },
+    {
+      "title": "LRF データを用いた複数対象追跡を目的としたクラスタリング手法の性能評価",
+      "language": "ja"
+    },
+    {
+      "title": "シリアスゲームを用いた認知症ケア教育用教材の開発と評価",
+      "language": "ja"
+    }
+  ]
+}

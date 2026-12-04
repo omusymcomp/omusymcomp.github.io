@@ -1,0 +1,29 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2011,
+  "master": [
+    {
+      "title": "エージェントの意思決定の振動低減",
+      "language": "ja"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "強化学習を用いたRoboCupサッカーエージェントのボール保持行動の獲得",
+      "language": "ja"
+    },
+    {
+      "title": "学習用パターンの重みを考慮したファジィ識別システムの性能調査",
+      "language": "ja"
+    },
+    {
+      "title": "サッカーエージェントの行動学習における入力変数の影響",
+      "language": "ja"
+    },
+    {
+      "title": "教示データを用いたカーエージェントの行動学習",
+      "language": "ja"
+    }
+  ]
+}

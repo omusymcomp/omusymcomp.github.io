@@ -1,0 +1,41 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2022,
+  "master": [
+    {
+      "title": "RoboCupサッカーゲームにおけるSituationScoreを用いた評価手法",
+      "language": "ja"
+    },
+    {
+      "title": "巡回監視問題における問題設定に起因する不確実さを評価する数理モデル",
+      "language": "ja"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "CW学習ファジィ識別器を用いた言語的なオンライン識別メカニズム説明の一考察",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCupサッカーにおけるフォワード選手の視覚情報補完のためのコミュニケーション",
+      "language": "ja"
+    },
+    {
+      "title": "カメラを用いた位置推定に基づくミニ四駆の自動制御と通信遅延への対処",
+      "language": "ja"
+    },
+    {
+      "title": "エリア監視問題における複数種類のドローンの監視地点への割り当て",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCupにおけるコーナーキック時の最適な守備配置の調査",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCupサッカーにおける自己組織化マップを利用した得点シーンの分類",
+      "language": "ja"
+    }
+  ]
+}

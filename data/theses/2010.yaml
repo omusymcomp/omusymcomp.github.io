@@ -1,0 +1,20 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2010,
+  "master": [
+    {
+      "title": "Speeding Up of Behavior Learning using Interactive Reinforcement Learning",
+      "language": "en"
+    },
+    {
+      "title": "GPGPUを用いたファジィパターン識別の高速化",
+      "language": "ja"
+    },
+    {
+      "title": "人からの教示を利用したサッカーエージェントの行動改良",
+      "language": "ja"
+    }
+  ],
+  "bachelor": []
+}

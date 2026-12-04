@@ -16,7 +16,7 @@ summary: "短い概要"
 カテゴリ: `conference`, `award`, `publication`, `robocup`, `research`, `event`, `announcement`。
 画像を `static/images/news/` に置き、Markdownで代替テキストと相対的なサイトルートからのURLを記載する（例 `![図の説明](/images/news/example.png)`）。公開前に権利を確認。非公開原稿をPublicへpushしない。
 
-教員承認後 `draft: false`。第2弾の表示仕様: 最新5件をトップに表示、全件をニュース一覧に日付降順、年度・カテゴリで閲覧可能。英語未翻訳記事は日本語のみと明示し日本語記事へ誘導。
+教員承認後 `draft: false`。第2弾の表示仕様: 最新3件の見出しをトップに表示、全件をニュース一覧に日付降順、年度・カテゴリで閲覧可能。英語未翻訳記事は日本語のみと明示し日本語記事へ誘導。
 
 ## 旧サイトからの復元（2026年12月）
 

@@ -1,0 +1,33 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2017,
+  "master": [
+    {
+      "title": "情報推薦を活用した教育支援システムの開発",
+      "language": "ja"
+    },
+    {
+      "title": "RNN Autoencoderを用いた移動軌跡の異常検知",
+      "language": "ja"
+    },
+    {
+      "title": "Evaluation of Situations in RoboCup 2D Simulations using Soccer Field Images",
+      "language": "en"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "RoboCup サッカーにおけるログファイルを用いた勝敗・得失点差予測",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup サッカーにおける共有知を用いたプランニング推測に基づく行動選択",
+      "language": "ja"
+    },
+    {
+      "title": "認知症ケア教育用シリアスゲームにおける学習意欲の維持を目的とした選択肢問題の導入",
+      "language": "ja"
+    }
+  ]
+}

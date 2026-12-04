@@ -1,0 +1,29 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2016,
+  "master": [
+    {
+      "title": "RoboCup サッカーにおける枝刈りを用いた行動制御手法の提案",
+      "language": "ja"
+    },
+    {
+      "title": "Imitation Learning of the Ball Owner Decision Making with Neural Networks in RoboCup Soccer 2D Simulation",
+      "language": "en"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "RoboCup サッカーにおける敵位置情報に基づいた敵フォーメーション識別",
+      "language": "ja"
+    },
+    {
+      "title": "ADAM アルゴリズムを用いた SIRMs ファジィシステムの逐次学習法",
+      "language": "ja"
+    },
+    {
+      "title": "LRF データに対する接近・オクルージョンを考慮した複数人物追跡手法の提案",
+      "language": "ja"
+    }
+  ]
+}

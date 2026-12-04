@@ -1,0 +1,33 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2020,
+  "master": [
+    {
+      "title": "RoboCup サッカーシミュレーション2D におけるオンライン競技システムの開発",
+      "language": "ja"
+    },
+    {
+      "title": "認知症ケア教育を題材としたロールプレイングにおけるCGキャラクター利用の効果",
+      "language": "ja"
+    },
+    {
+      "title": "移動カメラを用いたエリア監視における変化検知",
+      "language": "ja"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "エリア監視問題における自律ロボットの視野導入と巡回地点の位置最適化",
+      "language": "ja"
+    },
+    {
+      "title": "学習支援システムにおける情報推薦の実装と評価",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCupサッカーにおけるFOSSEアプローチの状況評価モデルの検討",
+      "language": "ja"
+    }
+  ]
+}

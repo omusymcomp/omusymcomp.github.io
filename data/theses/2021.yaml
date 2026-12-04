@@ -1,0 +1,29 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2021,
+  "master": [
+    {
+      "title": "建築設計における業務効率化システムの開発",
+      "language": "ja"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "監視経路生成における寄り道を用いた修正",
+      "language": "ja"
+    },
+    {
+      "title": "監視経路問題におけるメタ・メタヒューリスティクスによる巡回地点割り当て",
+      "language": "ja"
+    },
+    {
+      "title": "画像処理を用いたモデルカーAIの自動制御の実装",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCup における対戦相手に応じた戦術変更の調査",
+      "language": "ja"
+    }
+  ]
+}

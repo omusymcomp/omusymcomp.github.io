@@ -1,0 +1,29 @@
+# Source: https://www.omu.ac.jp/i/scom/theses/
+# March graduation belongs to the preceding academic year; September belongs to the same year.
+{
+  "academic_year": 2013,
+  "master": [
+    {
+      "title": "ファジィ識別におけるConfidence-Weighted学習の性能評価",
+      "language": "ja"
+    }
+  ],
+  "bachelor": [
+    {
+      "title": "レーザレンジファインダを用いた高齢者見守りシステムの開発",
+      "language": "ja"
+    },
+    {
+      "title": "RoboCupサッカーにおけるSIRMsファジィシステムを用いたログからの行動評価",
+      "language": "ja"
+    },
+    {
+      "title": "LRFデータに対するパーティクルフィルタを用いた人物追跡",
+      "language": "ja"
+    },
+    {
+      "title": "インタラクティブ強化学習を用いた行動評価の高速化",
+      "language": "ja"
+    }
+  ]
+}
