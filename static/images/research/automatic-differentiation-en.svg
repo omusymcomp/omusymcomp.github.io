@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 1408" role="img" aria-labelledby="title desc">
+<title id="title">Research on Automatic Differentiation</title>
+<desc id="desc">Three stages of research: computational graphs, reverse-mode algorithm implementation, and high-performance automatic differentiation libraries. Example function f(x,y,z) = xy + sin(z).</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L9 3 L0 6 Z" fill="#161616"/></marker>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#161616}
+    .heading{font-size:31px;font-weight:700;fill:#0b3779}
+    .body{font-size:28px}
+    .math{font-family:Georgia,"Times New Roman",serif;font-size:31px;font-style:italic}
+    .node{fill:#fff;stroke:#161616;stroke-width:2.3}
+    .edge{fill:none;stroke:#161616;stroke-width:2.3;marker-end:url(#arrow)}
+    .code{font-family:"Courier New",monospace;font-size:23px}
+    .keyword{fill:#173e96}
+    .comment{fill:#67717b}
+    .number{font-size:32px;font-weight:bold;fill:white;text-anchor:middle}
+    .line{stroke:#c9cdd0;stroke-width:2}
+    .symbol{fill:none;stroke:#161616;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+  </style>
+</defs>
+<rect width="1056" height="1408" fill="white"/>
+<g text-anchor="middle">
+  <text x="528" y="92" font-size="47" font-weight="700">Research on Automatic Differentiation</text>
+  <text x="528" y="150" font-size="29">Developing algorithms and implementation methods</text>
+  <text x="528" y="191" font-size="29">for efficient and accurate automatic differentiation</text>
+</g>
+<g aria-label="Computational graph">
+  <path class="edge" d="M240 326 V359"/><path class="edge" d="M219 414 L162 454"/><path class="edge" d="M261 414 L318 454"/>
+  <path class="edge" d="M123 497 L103 531"/><path class="edge" d="M153 497 L175 531"/><path class="edge" d="M340 501 V531"/>
+  <circle class="node" cx="240" cy="298" r="28"/><circle class="node" cx="240" cy="390" r="28"/>
+  <circle class="node" cx="139" cy="473" r="28"/><circle class="node" cx="340" cy="473" r="28"/>
+  <circle class="node" cx="93" cy="565" r="28"/><circle class="node" cx="185" cy="565" r="28"/><circle class="node" cx="340" cy="565" r="28"/>
+  <g text-anchor="middle" dominant-baseline="central" class="math">
+    <text x="240" y="298">f</text><text x="240" y="390" font-style="normal">+</text>
+    <text x="139" y="473" font-style="normal">∗</text><text x="340" y="473" font-style="normal" font-size="24">sin</text>
+    <text x="93" y="565">x</text><text x="185" y="565">y</text><text x="340" y="565">z</text>
+  </g>
+</g>
+<circle cx="455" cy="324" r="26" fill="#0b3779"/><text class="number" x="455" y="335">1</text>
+<text class="heading" x="495" y="335" font-size="29">Represent Computations as Graphs</text>
+<g class="body">
+  <text x="431" y="397">Represent function evaluation as a</text>
+  <text x="431" y="434">computational graph and define how</text>
+  <text x="431" y="471">derivatives propagate.</text>
+</g>
+<rect x="431" y="495" width="545" height="85" rx="7" fill="#edf3fa" stroke="#839dbb" stroke-width="1.8"/>
+<text x="703" y="547" class="math" text-anchor="middle" font-size="34">f(x, y, z) = xy + sin(z)</text>
+<path d="M517 623 H539 V642 H553 L528 666 L503 642 H517 Z" fill="#888"/>
+<path class="line" d="M60 677 H996"/>
+<circle cx="97" cy="759" r="26" fill="#0b3779"/><text class="number" x="97" y="770">2</text>
+<text class="heading" x="141" y="769">Algorithm Implementation</text>
+<g class="body">
+  <text x="76" y="839">Implement reverse-mode</text>
+  <text x="76" y="876">differentiation to compute</text>
+  <text x="76" y="913">gradients efficiently.</text>
+</g>
+<rect x="544" y="713" width="440" height="300" rx="8" fill="#fafbfc" stroke="#a3a8ae" stroke-width="1.7"/>
+<g class="code" xml:space="preserve">
+  <text x="565" y="752" fill="#69727c">1</text><text x="600" y="752"><tspan class="keyword">struct</tspan> Node {</text>
+  <text x="565" y="784" fill="#69727c">2</text><text x="600" y="784">  Op op;</text>
+  <text x="565" y="816" fill="#69727c">3</text><text x="600" y="816">  vector&lt;Node*&gt; inputs;</text>
+  <text x="565" y="848" fill="#69727c">4</text><text x="600" y="848">  <tspan class="keyword">double</tspan> value, adj;</text>
+  <text x="565" y="880" fill="#69727c">5</text><text x="600" y="880">};</text>
+  <text x="565" y="912" fill="#69727c">6</text><text x="600" y="912"><tspan class="keyword">void</tspan> backward(Node* out) {</text>
+  <text x="565" y="944" fill="#69727c">7</text><text x="600" y="944" class="comment">  // Reverse-mode AD</text>
+  <text x="565" y="976" fill="#69727c">8</text><text x="600" y="976">}</text>
+</g>
+<path d="M517 1024 H539 V1043 H553 L528 1067 L503 1043 H517 Z" fill="#888"/>
+<path class="line" d="M60 1080 H996"/>
+<circle cx="97" cy="1131" r="26" fill="#0b3779"/><text class="number" x="97" y="1142">3</text>
+<text class="heading" x="141" y="1127">Toward a High-Performance</text>
+<text class="heading" x="141" y="1164">Automatic Differentiation Library</text>
+<g class="symbol">
+  <path d="M107 1193 Q126 1178 137 1179 Q137 1190 123 1211 L111 1218 L99 1206 Z M111 1218 L109 1231 L96 1227 L99 1217 M99 1206 L86 1209 L82 1221 L94 1218"/>
+  <circle cx="121" cy="1195" r="4"/>
+  <ellipse cx="109" cy="1260" rx="22" ry="8"/><path d="M87 1260 V1286 C87 1297 131 1297 131 1286 V1260 M87 1273 C87 1284 131 1284 131 1273"/>
+  <circle cx="109" cy="1330" r="21"/><path d="M98 1330 L106 1338 L120 1321"/>
+</g>
+<g class="body"><text x="160" y="1215">Fast computation</text><text x="160" y="1283">Low memory usage</text><text x="160" y="1340">Accurate gradient computation</text></g>
+<g class="symbol" stroke-width="5"><rect x="670" y="1192" width="220" height="127" rx="7"/><path d="M670 1319 L652 1338 Q648 1345 659 1345 H901 Q912 1345 908 1338 L890 1319 M765 1319 L770 1325 H790 L795 1319 M758 1238 L738 1255 L758 1272 M803 1238 L823 1255 L803 1272 M788 1230 L774 1280"/></g>
+<g text-anchor="middle" font-size="23"><text x="780" y="1375">Supporting diverse research and applications</text></g>
+</svg>

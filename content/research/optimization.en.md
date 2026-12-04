@@ -11,4 +11,4 @@ This research area investigates mathematical optimization and numerical analysis
 
 ## Automatic differentiation
 
-{{< figure src="images/research/automatic-differentiation.webp" alt="Conceptual illustration of automatic differentiation (Japanese)" caption="Conceptual illustration of automatic differentiation (Japanese)" >}}
+{{< figure src="images/research/automatic-differentiation-en.svg" alt="Conceptual illustration of automatic differentiation" caption="Conceptual illustration of automatic differentiation" >}}

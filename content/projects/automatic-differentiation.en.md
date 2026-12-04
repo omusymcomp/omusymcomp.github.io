@@ -18,4 +18,4 @@ Computing derivatives of complex functions efficiently and accurately is importa
 
 Research addresses automatic differentiation algorithms and computational-library implementations, including derivative computation using computational graphs.
 
-{{< figure src="images/research/automatic-differentiation.webp" alt="Conceptual diagram of automatic differentiation using computational graphs and backpropagation" caption="Conceptual diagram of automatic differentiation using computational graphs and backpropagation" >}}
+{{< figure src="images/research/automatic-differentiation-en.svg" alt="Conceptual diagram of automatic differentiation using computational graphs and backpropagation" caption="Conceptual diagram of automatic differentiation using computational graphs and backpropagation" >}}
