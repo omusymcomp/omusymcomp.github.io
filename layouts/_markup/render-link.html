@@ -1,0 +1,3 @@
+{{- $url := urls.Parse .Destination -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if and (eq .Page.Section "news") (in (slice "http" "https") $url.Scheme) (ne $url.Host "omusymcomp.github.io") }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /* External links in news articles open in a separate tab. */ -}}
