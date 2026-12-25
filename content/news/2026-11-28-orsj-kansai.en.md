@@ -23,6 +23,6 @@ Both presentations were given in Japanese. The English presentation titles below
 ### A Case Study of Numerical Errors in Optimization Problems Using Arbitrary-Precision Arithmetic
 
 - **Original Japanese title:** 任意精度演算を用いた最適化問題における数値誤差の事例研究
-- **Authors:** 川端 大介 (Kawabata), Yoshifumi Kusunoki, Tomoharu Nakashima, 檀 寛成 (Waseda University)
+- **Authors:** 川端 大介 (Kawabata), Yoshifumi Kusunoki, Tomoharu Nakashima, 檀 寛成 (Professor, Waseda University)
 - **Presenter:** Kawabata
 - **Presentation date:** Saturday, November 28, 2026
