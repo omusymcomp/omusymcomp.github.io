@@ -14,3 +14,5 @@
 /* Award certificates: the full image opens on click. */
 .media-figure.award-certificate{max-width:480px;margin:1.7rem auto;text-align:center;}
 .award-certificate img{width:100%;height:auto;}
+
+.media-figure.award-certificate-wide{max-width:640px;}
