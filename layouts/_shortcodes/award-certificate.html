@@ -1,0 +1,7 @@
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" -}}
+{{- if not (and $src $alt) -}}{{ errorf "award-certificate requires src and alt: %s" .Position }}{{- end -}}
+<figure class="media-figure award-certificate">
+  <a href="{{ $src | relURL }}" target="_blank" rel="noopener noreferrer"><img src="{{ $src | relURL }}" alt="{{ $alt }}" loading="lazy"></a>
+  {{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

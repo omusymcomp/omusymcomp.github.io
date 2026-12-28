@@ -10,3 +10,7 @@
 .category-tag[data-category="research"]{background:#dbf2f0;color:#105c60;border-color:#a4cecb;}
 .category-tag[data-category="event"]{background:#fbe5e1;color:#8d3a32;border-color:#e4b4ab;}
 .category-tag[data-category="announcement"]{background:#e8edf3;color:#47566a;border-color:#c8d2df;}
+
+/* Award certificates: the full image opens on click. */
+.media-figure.award-certificate{max-width:480px;margin:1.7rem auto;text-align:center;}
+.award-certificate img{width:100%;height:auto;}
